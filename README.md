@@ -1,9 +1,6 @@
 # Stanford-Cars-Capstone-Project
 Image classification capstone project based on the Stanford Cars dataset with preprocessing, CNN and ResNet models, model evaluation and Gradio demo.
 
-End-to-end image classification project based on the Stanford Cars dataset using PyTorch, CNN, and ResNet models.
-The project includes data preprocessing, training, evaluation, checkpoint loading, and an interactive Gradio demo.
-
 ## Project overview
 
 This repository contains a deep learning project for fine-grained car model classification.
